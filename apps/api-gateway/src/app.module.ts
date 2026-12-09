@@ -1,5 +1,6 @@
 import { ClientsModule, Transport } from "@nestjs/microservices";
 import { OrdersController } from "./orders/orders.controller.js";
+import { UsersController } from "./users/users.controller.js";
 import { MICROSERVICES_CLIENTS } from "./constants.js";
 import { ConfigModule } from "@nestjs/config";
 import { Module } from "@nestjs/common";
@@ -27,6 +28,9 @@ import { Module } from "@nestjs/common";
       }
     ])
   ],
-  controllers: [OrdersController]
+  controllers: [
+    OrdersController,
+    UsersController
+  ]
 })
 export class AppModule { };

@@ -14,7 +14,7 @@ export class OrdersController {
     @MessagePattern("create_order")
     async createOrder(order: any) {
 
-        console.log({ message: "Order Received On The Order Microservice", order });
+        console.log({ message: "Order Received On The Order Microservices", order });
 
         this.productRedisClient.emit("order.created", order);
 

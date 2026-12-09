@@ -17,11 +17,11 @@ export class ProductsController {
     };
 
     @EventPattern("order.created")
-    async updateStock(order: { id: number; productId: number }) {
+    async updateStock(order: { productId: number }) {
 
         console.log("Checking Stock For The Product: ", order.productId);
 
-        console.log("Stock Updated");
+        console.log("Product Stock Updated");
 
     };
 
