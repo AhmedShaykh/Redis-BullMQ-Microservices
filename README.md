@@ -1,1 +1,0 @@
-# Redis Valkey & BullMQ Email Queue Microservices With Aiven Cloud!
